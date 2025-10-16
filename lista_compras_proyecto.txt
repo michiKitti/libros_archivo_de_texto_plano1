@@ -1,0 +1,6 @@
+Ciencia_Ficción=50000
+Aventura=55000
+Acción=60000
+Fantasía=40000
+
+crepusculo=34000
