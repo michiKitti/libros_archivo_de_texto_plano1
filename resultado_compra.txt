@@ -1,4 +1,4 @@
-📅 Fecha y hora del reporte: 15/10/2025 23:51:18
+ Fecha y hora del reporte: 16/10/2025 17:27:37
 
 Resumen de compra:
 -------------------
@@ -6,9 +6,8 @@ Ciencia_Ficción - $50000
 Aventura - $55000
 Acción - $60000
 Fantasía - $40000
-crepusculo - $34000
 
-Total: $239000
-Promedio: $47800.00
+Total: $205000
+Promedio: $51250.00
 Máximo: Acción -> $60000
-Mínimo: crepusculo -> $34000
+Mínimo: Fantasía -> $40000

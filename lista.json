@@ -1,1 +1,18 @@
-[{"genero":"Ciencia_Ficción","precio":50000},{"genero":"Aventura","precio":55000},{"genero":"Acción","precio":60000},{"genero":"Fantasía","precio":40000},{"genero":"crepusculo","precio":34000}]
+[
+    {
+        "genero": "Ciencia_Ficción",
+        "precio": 50000
+    },
+    {
+        "genero": "Aventura",
+        "precio": 55000
+    },
+    {
+        "genero": "Acción",
+        "precio": 60000
+    },
+    {
+        "genero": "Fantasía",
+        "precio": 40000
+    }
+]
